@@ -1,3 +1,3 @@
 # Beginner-demo
 Learning basics of github
-Author: Anshul:)
+Author: Anshul (FunnyFox)
